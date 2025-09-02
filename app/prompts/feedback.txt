@@ -1,0 +1,6 @@
+Analyze the wallet’s DApp interactions.
+Highlight:
+1. Which dApps they use the most.
+2. How much time they spend before taking actions.
+3. If they perform many or few transactions.
+4. Suggest improvements for better engagement.
